@@ -1,0 +1,1 @@
+it's text file. It contains some text data for testing purposes. You can use this file to practice reading and writing files in Python.
